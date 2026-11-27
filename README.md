@@ -6,7 +6,7 @@ merged, all in one PR comment. Once a week it audits the whole CODEOWNERS file
 against the repository and the GitHub API, including owners who have gone dormant.
 
 Part of the [Mainfast suite](https://github.com/mainfast/mainfast/blob/main/README.md). Free for everyone, with no key, under
-[FSL-1.1-ALv2](https://github.com/mainfast/mainfast/blob/main/README.md#licence); see [the plans](https://github.com/mainfast/mainfast/blob/main/README.md#free-and-open-source-and-enterprise).
+[FSL-1.1-ALv2](https://github.com/mainfast/mainfast/blob/main/README.md#licence); see [the plans](https://github.com/mainfast/mainfast/blob/main/README.md#plans).
 
 ## Quick start
 
